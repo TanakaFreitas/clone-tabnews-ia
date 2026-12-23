@@ -4,7 +4,8 @@ const API_URL =
 async function buscarTotal() {
   try {
     const resposta = await fetch(API_URL, {
-      cache: "no-store",
+      // Permite servir a página estática, atualizando o total em segundo plano.
+      next: { revalidate: 60 },
       signal: AbortSignal.timeout(5000),
     });
     if (!resposta.ok) return null;
