@@ -23,3 +23,9 @@ Clone do [TabNews](https://www.tabnews.com.br), feito no contexto do curso.dev.
 
 - Toda rota precisa de um teste E2E, que acessa o servidor e o banco de verdade, sem mocks.
 - O teste de uma rota da API segue o caminho dela: `app/api/v1/status/route.js` é testada em `tests/api/v1/status.test.js`.
+
+## Fluxo de trabalho
+
+- Siga o GitHub Flow: nada de commit direto na `main`, toda mudança entra por um pull request.
+- Crie a branch sempre a partir da `main` atualizada (`git switch main && git pull`).
+- Depois do merge, apague a branch local e a remota.
