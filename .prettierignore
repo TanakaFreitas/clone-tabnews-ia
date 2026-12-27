@@ -1,0 +1,13 @@
+# O Prettier já ignora node_modules e o que está no .gitignore.
+
+# Gerado pelo npm
+package-lock.json
+
+# Saídas de build
+out
+build
+
+# Skills de terceiros: o skills-lock.json guarda o hash do conteúdo delas
+.agents
+.claude
+skills-lock.json

@@ -25,9 +25,7 @@ export default async function TotalConteudos() {
   const total = await buscarTotal();
 
   if (total === null) {
-    return (
-      <p className="total">Total de conteúdos indisponível no momento</p>
-    );
+    return <p className="total">Total de conteúdos indisponível no momento</p>;
   }
 
   return (
