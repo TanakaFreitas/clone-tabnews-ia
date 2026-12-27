@@ -4,7 +4,7 @@ import { defineConfig, globalIgnores } from "eslint/config";
 import nextVitals from "eslint-config-next/core-web-vitals";
 import prettier from "eslint-config-prettier/flat";
 
-// Métodos do `vi` que criam mocks, incluindo os de tempo, variáveis globais e
+// Métodos do `vi` que criam mocks, incluindo os de data, variáveis globais e
 // variáveis de ambiente.
 const metodosDeMock = [
   "mock",
@@ -15,7 +15,6 @@ const metodosDeMock = [
   "spyOn",
   "stubGlobal",
   "stubEnv",
-  "useFakeTimers",
   "setSystemTime",
 ];
 
