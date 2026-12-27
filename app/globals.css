@@ -27,3 +27,22 @@ p {
 .total strong {
   font-size: 2rem;
 }
+
+.botao {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.375rem;
+  background-color: #1a7f37;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.botao:hover {
+  background-color: #116329;
+}
+
+.botao:focus-visible {
+  outline: 3px solid #0969da;
+  outline-offset: 2px;
+}

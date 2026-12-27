@@ -12,7 +12,9 @@ export default function Home() {
         com valor concreto
       </p>
       <TotalConteudos />
-      <a href="https://www.tabnews.com.br">Acessar o TabNews oficial</a>
+      <a className="botao" href="https://www.tabnews.com.br">
+        Acessar o TabNews oficial
+      </a>
     </main>
   );
 }
