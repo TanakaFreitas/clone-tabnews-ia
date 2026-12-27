@@ -1,0 +1,17 @@
+services:
+  database:
+    image: postgres:19.0
+    env_file: .env.development
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql
+    healthcheck:
+      # Pelo TCP, porque na primeira subida o banco temporário só usa o socket.
+      test: pg_isready -h localhost -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"
+      interval: 1s
+      timeout: 5s
+      retries: 30
+
+volumes:
+  postgres_data:
